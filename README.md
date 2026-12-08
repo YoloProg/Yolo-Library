@@ -5,14 +5,9 @@ Yolo Library is a lightweight shared library for mods that provides common APIs,
 Yolo Library is not a standalone mod and does not add gameplay content by itself. Install it only if another mod requires it as a dependency.
 
 Features
+
 Shared runtime library for compatible mods
 
 Common APIs and utility functions
 
 Simplifies mod integration and dependency handling
-
-Reduces duplicated code between mods
-
-Lightweight and designed to stay out of the way
-
-Easy to install as a required dependency
