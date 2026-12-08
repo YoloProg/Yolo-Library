@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "yolo-lib",
+	"version": "${version}",
+	"name": "Yolo Lib",
+	"description": "Library mod: bundles Apache HttpClient 4.5.14 / HttpCore 4.4.16 / Commons Logging 1.3.5 for other mods (e.g. httpgoodoldmod).",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/yolo-lib/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"yolo_lib.YoloLib"
+		],
+		"client": [
+			"yolo_lib.client.YoloLibClient"
+		]
+	},
+	"mixins": [
+		"yolo-lib.mixins.json",
+		{
+			"config": "yolo-lib.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
